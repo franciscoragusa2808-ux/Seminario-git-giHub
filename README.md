@@ -62,5 +62,23 @@ Esto es una lista:
  * José
  * Paco
 
+<!--Tablas -->
+
+| Nombre | Edad | Sexo |
+| --- | --- | --- |
+| Francisco | 24 | Masculino |
+
+
+<!--Saltos de línea -->
+
+En esta frase 
+
+existe un salto de línea
+
+
+<!-- Citar textos -->
+
+> Así se cita un texto
+
 
 
